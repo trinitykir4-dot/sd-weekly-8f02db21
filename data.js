@@ -585,5 +585,87 @@ window.WEEKS = [
       "Match 3 in T&G now, or Sandro keeps the art ([asked 19 Nov](https://b2spin.enterprise.slack.com/archives/D0B4LNSJQGG/p1795114743035779))?",
       "6-month goals proposal: OK ([sent 24 Nov](https://b2spin.enterprise.slack.com/archives/D0B4LNSJQGG/p1795528229844579))?"
     ]
+  },
+  {
+    id: "2026-12-04",
+    label: "27 Nov - 4 Dec",
+    period: "27 Nov - 4 Dec",
+    cutoff: "2026-12-04T11:30:00Z",
+    sprint: "Sprint 5 · 23 Nov - 4 Dec, week 2",
+    meeting: "AI Sprint Planning, Fri 4 Dec 15:30",
+    total: 61,
+    slack: null,
+    cards: [
+      { name: "Game thumbnails: X6 clean-up, character pick, provider packs and logos, Edgar's guide and live setup, Tiles bot in provider channels, January games started, slides with 5 decisions", cat: "other", type: "New project", h: 21.8 },
+      { name: "B2S identity done (guide, Figma file, skill) and the typography skill for our pages and decks", cat: "wow", type: "Improvement", h: 6.5 },
+      { name: "Brief Hub: security fixes, OneLogin, company GitHub and Vercel", cat: "bh", type: "Other", h: 6.5 },
+      { name: "Game provider logins: 1Password vault for designers, leaver checklist idea", cat: "wow", type: "Improvement", h: 6.0 },
+      { name: "Brief Hub: hand to Danila, Skeleton files, prep for the Miriam intro (Ops view, briefing flow, month plan)", cat: "bh", type: "Other", h: 5.2 },
+      { name: "Design Assets Exporter: real campaign files, folder list", cat: "plugins", type: "Feature", h: 3.4 },
+      { name: "Design Wiki: live, fixes and handoffs", cat: "wow", type: "New project", h: 3.0 },
+      { name: "Team meetings", cat: "wow", type: "Other", h: 2.5 },
+      { name: "Board upkeep, Slack asks, metrics", cat: "wow", type: "Other", h: 2.1 },
+      { name: "Plugin support: WebP exporter for Kristina's team", cat: "plugins", type: "Improvement", h: 2.0 },
+      { name: "BAU automation: project set up, first candidates", cat: "other", type: "New project", h: 0.9 },
+      { name: "T&G: missing RetroWins assets, HM library publish", cat: "tg", type: "Improvement", h: 0.9 },
+      { name: "Rive Animation skill in the tool kit", cat: "plugins", type: "Other", h: 0.4 }
+    ],
+    sprintPlan: {
+      capacity: 60, spent: 0, col2: "Proposed for Sprint 6",
+      split: [],
+      rows: [
+        ["Game thumbnails: compare with Lobby Magic, request to handoff, January games", "22 h", "-", "Planned"],
+        ["Brief Hub: real briefs with Miriam and Danila, hand to Danila", "8 h", "-", "Planned"],
+        ["T&G all brands and DS library", "8 h", "-", "Planned"],
+        ["BAU automation: first drafts for New Game Mailers", "6 h", "-", "Planned"],
+        ["Design Wiki: fixes, Product Functional on 18 Dec", "6 h", "-", "Planned"],
+        ["Design Assets Exporter: first real run with Ops", "3 h", "-", "Planned"],
+        ["1Password and leaver checklist", "2 h", "-", "Planned"],
+        ["Meetings and board", "5 h", "-", ""]
+      ]
+    },
+    tldr: [
+      "Game thumbnails took most of the week, 22 h: January games started, live setup with Edgar, slides with 5 decisions. We walked through it today.",
+      "Brief Hub: security fixes done. Intro with Miriam and Danila today; the goal is regular use for new briefs in January.",
+      "BAU automation: project set up on 30 Nov. First candidates: New Game Mailers and provider tournaments.",
+      "Provider logins moved to a 1Password vault. Next: a leaver checklist with IT and HR.",
+      "Sprint 5 total: at least 113 h. T&G got 7 of the 20 h planned, because thumbnails came first."
+    ],
+    story: [
+      { title: "Game thumbnails", h: 22, state: "Main focus, as agreed on 27 Nov", img: "thumbs", blocker: "", points: [
+        "Cleaned up X6 screenshots and the character pick, collected provider packs and logos, wrote a guide for Edgar and set up a live view with him on 3 Dec.",
+        "January games started (Pirate Twin Spins, 3 Power Bison).",
+        "Today's walkthrough with you and Edgar covered the flow. Next: compare with Lobby Magic and improve the path from request to handoff."
+      ]},
+      { title: "Brief Hub", h: 12, state: "Stable, moving to real use", img: "approved", blocker: "", points: [
+        "Security fixes are in: OneLogin sign-in, company GitHub and Vercel.",
+        "Intro with Miriam and Danila today. Before it: an Ops view in the brief, the briefing flow in FigJam (today and planned), and a month plan from the Ecosystem Doc.",
+        "Next: real briefs through Brief Hub, then hand it to Danila."
+      ]},
+      { title: "BAU automation", h: 1, state: "Started", img: "welcome", blocker: "", points: [
+        "About 130 design tickets a month on the [Campaign Delivery Board](https://b2spin.monday.com/boards/7685433525), most of them the same campaign in 4 brands.",
+        "First step: ready drafts in all brand sizes from the T&G masters for New Game Mailers and provider tournaments, so the designer checks and approves. [Card](https://b2spin.monday.com/boards/18429306474/pulses/13671184860)"
+      ]},
+      { title: "Provider logins and B2S identity", h: 12, state: "Done / in progress", img: "all-clear", blocker: "", points: [
+        "Provider logins are moving into a 1Password vault for designers. Leaver checklist: you said yes on 3 Dec, I'll draft it and take it to IT and HR.",
+        "The [B2S identity](https://b2s-design-wiki.vercel.app/design/identity) is done: one black and white look for our tools, documents and decks, with a skill for AI tools. Plus a typography skill, so our pages have no broken lines."
+      ]}
+    ],
+    done: [
+      "B2S identity: guide, Figma file and a skill for AI tools.",
+      "Typography skill for our pages, decks and Figma covers.",
+      "Rive Animation skill added to the tool kit next to the plugins.",
+      "Brief Hub: security fixes in, intro with Miriam and Danila."
+    ],
+    takeaways: [
+      "At least 61 h from Friday 27 Nov 11:30 to Friday 4 Dec 12:30; manual Figma work is not tracked.",
+      "Game thumbnails took 22 h, as agreed: priority over T&G.",
+      "Sprint 5: at least 113 h in 2 weeks; T&G got 7 of 20 planned hours."
+    ],
+    topics: [
+      "Sprint 6 proposal, 60 h (table above).",
+      "B2S identity: OK to offer it to Tristan for Monetisation Control ([asked 30 Nov](https://b2spin.enterprise.slack.com/archives/D0B4LNSJQGG))?",
+      "BAU automation: 6 h in Sprint 6 next to thumbnails, or wait until January?"
+    ]
   }
 ];
