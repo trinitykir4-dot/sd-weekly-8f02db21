@@ -76,20 +76,41 @@ th{color:var(--dim);font-weight:500;font-size:13px}
 select{background:var(--card);color:var(--txt);border:1px solid var(--edge);border-radius:var(--r-ctl);padding:8px 14px;font:inherit}
 select:focus{outline:0;border-color:var(--txt);box-shadow:inset 0 0 0 .5px var(--txt)}
 .foot{margin-top:64px;padding-top:20px;border-top:1px solid var(--line);color:var(--faint);font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-</style></head>
+</style><style id="typo-sweep">
+/* typography: balanced headings, no lone last words, readable line length */
+:where(h1,h2,h3,h4,h5,h6){text-wrap-style:balance}
+:where(p,li,dd,dt,figcaption,blockquote,td,th,summary,small,footer){text-wrap-style:pretty}
+:where(p,li,dd,figcaption,blockquote){max-width:34em}
+#view :where(div,span,b){text-wrap-style:pretty}
+</style>
+</head>
 <body><div class="wrap">
 <header class="hero">
  <div>
   <div class="eyebrow">B2Spin · Systems Design</div>
   <h1>Weekly<br>overview</h1>
-  <p class="lead">Kir Artemov's hours for the Friday call with Noel. Sources: Claude working sessions, Slack, calendar. Manual Figma work is not visible, so every number is a lower bound. Board: <a href="https://b2spin.monday.com/boards/18429306474">AI Systems Design on monday</a></p>
+  <p class="lead">Kir Artemov’s hours for the Friday call with Noel. Sources: Claude working sessions, Slack, calendar. Manual Figma work is not visible, so every number is a lower bound. Board: <a href="https://b2spin.monday.com/boards/18429306474">AI Systems Design on monday</a></p>
  </div>
  <img src="img/systems.webp" alt="">
 </header>
 <nav class="tabs" id="tabs"></nav>
 <main id="view"></main>
-<footer class="foot"><span>Kept by Systems Design</span><span>Every number is a lower bound</span></footer>
+<footer class="foot"><span>Kept by Systems Design</span><span>Every number is a lower bound</span></footer>
 </div>
+<script id="typo-bind">
+/* typography at render time: keep short words and numbers with their neighbour (no-break space), texts come from data.js */
+(()=>{const SKIP=/^(SCRIPT|STYLE|PRE|CODE|TEXTAREA)$/;
+const MON='Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec';
+const R=[[/(^|[\s(\u00A0])(a|an|the|of|to|in|on|at|by|for|and|or|but|I|A|An|The|Of|To|In|On|At|By|For|And|Or|But) (?=\S)/g,'$1$2\u00A0'],
+ [new RegExp('\\b(\\d+) (?=(h|min|px|%|'+MON+')\\b)','g'),'$1\u00A0'],
+ [new RegExp('\\b('+MON+'|Sprint|Week) (?=\\d)','g'),'$1\u00A0']];
+const fix=t=>{let v=t;for(let k=0;k<2;k++)for(const [re,to] of R)v=v.replace(re,to);return v};
+const walk=n=>{if(n.nodeType===3){const v=fix(n.nodeValue);if(v!==n.nodeValue)n.nodeValue=v;return}
+ if(n.nodeType!==1||SKIP.test(n.tagName))return;for(const c of n.childNodes)walk(c)};
+const run=()=>walk(document.body);
+new MutationObserver(ms=>{for(const m of ms)for(const a of m.addedNodes)walk(a)}).observe(document.body,{childList:true,subtree:true});
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();})();
+</script>
 <script src="data.js"></script>
 <script>
 const C=window.CATEGORIES,T=window.TYPES,W=window.WEEKS;
