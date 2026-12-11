@@ -667,5 +667,91 @@ window.WEEKS = [
       "B2S identity: OK to offer it to Tristan for Monetisation Control ([asked 30 Nov](https://b2spin.enterprise.slack.com/archives/D0B4LNSJQGG))?",
       "BAU automation: 6 h in Sprint 6 next to thumbnails, or wait until January?"
     ]
+  },
+  {
+    id: "2026-12-11",
+    label: "4-11 Dec",
+    period: "4-11 Dec",
+    cutoff: "2026-12-11T11:00:00Z",
+    sprint: "Sprint 6 · 7-18 Dec, week 1",
+    meeting: "AI Systems overview, Fri 11 Dec 12:30",
+    total: 51,
+    slack: null,
+    cards: [
+      { name: "Game thumbnails: handover to Edgar on 10 Dec, January games, design@ logins in provider portals", cat: "other", type: "New project", h: 17.4 },
+      { name: "T&G all brands: Match tile in HM, Plinko FREE icon rule, library publishes", cat: "tg", type: "Improvement", h: 6.8 },
+      { name: "B2S identity and typography skill: fixes, ChatGPT and Claude versions", cat: "wow", type: "Improvement", h: 5.0 },
+      { name: "Design Wiki: wiki inside Claude, fixes, plan for a 2nd owner", cat: "wow", type: "New project", h: 3.9 },
+      { name: "Theme Popup Builder MOPO: v1.5.26 and v1.5.27, Short Churn zips re-made", cat: "plugins", type: "Bug", h: 3.7 },
+      { name: "Brief Hub: hand to Danila, Slavi's questions on Skeleton files", cat: "bh", type: "Other", h: 3.0 },
+      { name: "Design system: DS library in the T&G files, help for Patricia and Chris", cat: "ds", type: "Improvement", h: 2.2 },
+      { name: "Plugin support: Kristina's button JSON, Saška's reward card, Questline and Chain Offer", cat: "plugins", type: "Improvement", h: 2.1 },
+      { name: "Team meetings", cat: "wow", type: "Other", h: 1.7 },
+      { name: "Board upkeep, Slack asks, metrics", cat: "wow", type: "Other", h: 1.7 },
+      { name: "BAU automation: SB New Game Mailer pilot, A/B headers from the master", cat: "other", type: "New project", h: 1.3 },
+      { name: "Claude seats and Ask AI cost: numbers for IT and finance", cat: "wow", type: "Other", h: 1.3 },
+      { name: "Design Assets Exporter: real campaign files", cat: "plugins", type: "Feature", h: 1.2 }
+    ],
+    sprintPlan: {
+      capacity: 60, spent: 41, col2: "Sprint 6 plan",
+      split: [],
+      rows: [
+        ["Game thumbnails: compare with Lobby Magic, request to handoff, January games", "22 h", "17 h", "Handed to Edgar"],
+        ["Brief Hub: real briefs with Miriam and Danila, hand to Danila", "8 h", "3 h", "Working on"],
+        ["T&G all brands and DS library", "8 h", "9 h", "Working on"],
+        ["BAU automation: first drafts for New Game Mailers", "6 h", "1 h", "Pilot with you"],
+        ["Design Wiki: fixes, Product Functional on 18 Dec", "6 h", "4 h", "Working on"],
+        ["Design Assets Exporter: first real run with Ops", "3 h", "1 h", "Working on"],
+        ["1Password and leaver checklist", "2 h", "0 h", "Not started"],
+        ["Meetings and board", "5 h", "3 h", ""]
+      ]
+    },
+    tldr: [
+      "Game thumbnails moved to Edgar on 10 Dec: the tile builder and the December overview now sit with him.",
+      "MOPO: plugin v1.5.27 writes the JSON the way the site expects. Chris's 4 Short Churn zips are re-made.",
+      "T&G: Match sits next to Mystery Chest in the HM minigame tile; Retool and the plugin stay the same.",
+      "Your Digital Design agent pilot: A/B frames and exports for the SB 20 Dec header come to you before Monday.",
+      "Sprint 6 week 1: at least 51 h. Sick morning on 9 Dec, day off on 17 Dec."
+    ],
+    story: [
+      { title: "Game thumbnails", h: 17, state: "Handed to Edgar", img: "thumbs", blocker: "", points: [
+        "From 10 Dec the tile builder and the Tiles & Screenshots plugin belong to Edgar. He got a start guide and a December overview: every game, what is missing and from whom.",
+        "design@ logins now work in the Evolution, Red Rake and Fantasma portals. BGaming and AvatarUX are still open on their side.",
+        "Next: compare the result with Lobby Magic, as you asked on 4 Dec."
+      ]},
+      { title: "MOPO and plugin support", h: 6, state: "Matej is checking", img: "approved", blocker: "", points: [
+        "Theme Popup Builder v1.5.27: MOPO Make ZIP writes the JSON like RW, so nobody fixes it by hand, and the Locked step keeps no Gold stroke. [Card](https://b2spin.monday.com/boards/18429306474/pulses/13143581376)",
+        "Chris's 4 Short Churn MOPO zips are re-made with the fix and sit in his Drive folders.",
+        "Small fixes for Kristina (button size in the JSON) and Saška (minigame reward card)."
+      ]},
+      { title: "T&G all brands", h: 7, state: "Working on", img: "all-clear", blocker: "", points: [
+        "HM: Chris's Match tile is in the T&G and published. Mystery Chest stays, Match sits next to it in the same minigame tile. [Card](https://b2spin.monday.com/boards/18429306474/pulses/13245989256)",
+        "Plinko: Natalie agreed the FREE icon rule, it is in the wiki.",
+        "Natalie will share the next minigames, so they reach the T&G of all brands before the chain offers start."
+      ]},
+      { title: "BAU automation pilot", h: 1, state: "In progress, you review", img: "welcome", blocker: "", points: [
+        "The SB New Game Mailer header for 20 Dec runs end to end: A and B headlines as instances of the [SB master](https://www.figma.com/design/VbMDOAha5sbxDjE8Mj1jXp?node-id=11487-950), PNG 1x export, time tracked. [Thread](https://b2spin.enterprise.slack.com/archives/C0CPFJG8P61/p1796817170070049)"
+      ]},
+      { title: "Design Wiki, B2S and Claude seats", h: 10, state: "Open questions", img: "all-clear", blocker: "", points: [
+        "The [Design Wiki](https://b2s-design-wiki.vercel.app) now opens inside Claude. Talk at Product Functional on 18 Dec.",
+        "Wiki updates run on my Mac, so I'm moving them to company systems. It needs a 2nd owner.",
+        "B2S identity skill: versions for ChatGPT and Claude."
+      ]}
+    ],
+    done: [
+      "Game thumbnails handed to Edgar.",
+      "Theme Popup Builder v1.5.27 with the MOPO JSON fix.",
+      "Match tile in the HM T&G, library published.",
+      "design@ logins in the Evolution, Red Rake and Fantasma portals."
+    ],
+    takeaways: [
+      "At least 51 h from Friday 4 Dec 12:30 to Friday 11 Dec 12:00; manual Figma work is not tracked.",
+      "Game thumbnails took 17 h and moved to Edgar.",
+      "Sprint 6 week 1: 41 h on planned cards, 1Password and the leaver checklist not started."
+    ],
+    topics: [
+      "Design Wiki: who should be the 2nd owner ([asked 7 Dec](https://b2spin.enterprise.slack.com/archives/D0B4LNSJQGG))?",
+      "Claude seats: any news from Nicholas?"
+    ]
   }
 ];
