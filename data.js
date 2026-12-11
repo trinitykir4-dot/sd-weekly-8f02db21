@@ -752,6 +752,14 @@ window.WEEKS = [
     topics: [
       "Design Wiki: who should be the 2nd owner ([asked 7 Dec](https://b2spin.enterprise.slack.com/archives/D0B4LNSJQGG))?",
       "Claude seats: any news from Nicholas?"
+    ],
+    agreed: [
+      "Design Wiki: Noel is the 2nd owner.",
+      "Game thumbnails: Edgar trains the system in December and January. Next, the tile requests from Rollout get automated.",
+      "BAU agent pilot: the main focus next week, no rush. The architecture is Kir's call.",
+      "Brief Hub: a rough estimate next week of moving it onto Skeleton.",
+      "T&G gaps list: RetroWins first as the reference. Kir shares it with the designers, Noel backs it.",
+      "Design Assets Exporter: digital designers run it, not Ops. Announced after a test with Ops."
     ]
   }
 ];
